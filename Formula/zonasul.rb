@@ -5,21 +5,21 @@
 class Zonasul < Formula
   desc "Zona Sul supermarket CLI for AI agents"
   homepage "https://github.com/voska/zonasul"
-  version "0.9.0"
+  version "0.9.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/voska/zonasul/releases/download/v0.9.0/zonasul_0.9.0_darwin_amd64.tar.gz"
-      sha256 "1bda8b05db99f4a865f96484e027bd9e172dd4729cba49cfd9ad2e5f62dd3190"
+      url "https://github.com/voska/zonasul/releases/download/v0.9.1/zonasul_0.9.1_darwin_amd64.tar.gz"
+      sha256 "6347c2ca5ee194e5b06257c89a533e998994d0a5a38c8e22eddf89014edcd0b9"
 
       define_method(:install) do
         bin.install "zonasul"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/voska/zonasul/releases/download/v0.9.0/zonasul_0.9.0_darwin_arm64.tar.gz"
-      sha256 "69caadcd046e28e934d6206cdc39239f39415c40d0d661fdde7e7dc2202d9403"
+      url "https://github.com/voska/zonasul/releases/download/v0.9.1/zonasul_0.9.1_darwin_arm64.tar.gz"
+      sha256 "d2253912d106bc56668faea2fad8f27aabf4a4ef1a17ba8b5ae67504cd382a89"
 
       define_method(:install) do
         bin.install "zonasul"
@@ -29,15 +29,15 @@ class Zonasul < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/zonasul/releases/download/v0.9.0/zonasul_0.9.0_linux_amd64.tar.gz"
-      sha256 "0665023334932d0616bb59f33151b77dc38a96e213b9152f8d9de56e1c0ef098"
+      url "https://github.com/voska/zonasul/releases/download/v0.9.1/zonasul_0.9.1_linux_amd64.tar.gz"
+      sha256 "d9c6cec99f04dab304fa8b3603c56bc32b225ff00967943397816f79caaaaa8a"
       define_method(:install) do
         bin.install "zonasul"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/zonasul/releases/download/v0.9.0/zonasul_0.9.0_linux_arm64.tar.gz"
-      sha256 "f177bc6045819abec272aaa37786071833ae9d557da3a8b767ae7f168be6339d"
+      url "https://github.com/voska/zonasul/releases/download/v0.9.1/zonasul_0.9.1_linux_arm64.tar.gz"
+      sha256 "aa9fb45f603d1ce2c068936e3d34c5c64e2bfb694c8ede4581fbd0dec619999f"
       define_method(:install) do
         bin.install "zonasul"
       end
