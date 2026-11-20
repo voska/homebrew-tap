@@ -5,21 +5,21 @@
 class Hn < Formula
   desc "Agent-friendly Hacker News CLI via the Algolia API"
   homepage "https://github.com/voska/hn-cli"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/voska/hn-cli/releases/download/v0.3.0/hn-cli_0.3.0_darwin_amd64.tar.gz"
-      sha256 "1c3e0032fab4ec9480649e3b03521529d69999059539af7c6525615fca322fef"
+      url "https://github.com/voska/hn-cli/releases/download/v0.4.0/hn-cli_0.4.0_darwin_amd64.tar.gz"
+      sha256 "f1d51b03837234531f030b4093c889f35c6a94901c7a38d7bf7416886291045e"
 
       define_method(:install) do
         bin.install "hn"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/voska/hn-cli/releases/download/v0.3.0/hn-cli_0.3.0_darwin_arm64.tar.gz"
-      sha256 "1812f2251c1f5495706d245ba794001282d9cabbc0e3ab42d7743eb8fd99be21"
+      url "https://github.com/voska/hn-cli/releases/download/v0.4.0/hn-cli_0.4.0_darwin_arm64.tar.gz"
+      sha256 "3122f04ab8782813702d6ad22a930b911d073573912aa285a1663c0c59772969"
 
       define_method(:install) do
         bin.install "hn"
@@ -29,15 +29,15 @@ class Hn < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/hn-cli/releases/download/v0.3.0/hn-cli_0.3.0_linux_amd64.tar.gz"
-      sha256 "138af3b03be46e1b1e84d628bf1afa19fe6fa0379ab10d95489102e329f94100"
+      url "https://github.com/voska/hn-cli/releases/download/v0.4.0/hn-cli_0.4.0_linux_amd64.tar.gz"
+      sha256 "b13feaa037f64f365fb3a46d48b647fb454ee8096b70a0b1627f03de5edbd15b"
       define_method(:install) do
         bin.install "hn"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/hn-cli/releases/download/v0.3.0/hn-cli_0.3.0_linux_arm64.tar.gz"
-      sha256 "780234f63bec928bc38ea5c11bc8c5de8825da0a607d3c312d972d0fcba8c618"
+      url "https://github.com/voska/hn-cli/releases/download/v0.4.0/hn-cli_0.4.0_linux_arm64.tar.gz"
+      sha256 "de81d7a416f2c037899e6d2e81c8c656a7a31e63d10f5e84a0c8af6e07882933"
       define_method(:install) do
         bin.install "hn"
       end
