@@ -5,13 +5,13 @@
 class Close < Formula
   desc "Close CRM CLI for humans and AI agents"
   homepage "https://github.com/voska/close"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/voska/close/releases/download/v0.2.0/close_0.2.0_darwin_amd64.tar.gz"
-      sha256 "7aa9e79ac64740046ce35ae841ccd10dc4caf5b8f2d9974a74ab3e01cd768027"
+      url "https://github.com/voska/close/releases/download/v0.2.1/close_0.2.1_darwin_amd64.tar.gz"
+      sha256 "e6473b10e39acd4d140f9e8adbf66b82b15e09753f88abd81cdee3ddbe7ee741"
 
       define_method(:install) do
         bin.install "close"
@@ -19,8 +19,8 @@ class Close < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/voska/close/releases/download/v0.2.0/close_0.2.0_darwin_arm64.tar.gz"
-      sha256 "a92bc0a376041b65d3c073f13a2c384a374064ce75227624af448e91ccc2c379"
+      url "https://github.com/voska/close/releases/download/v0.2.1/close_0.2.1_darwin_arm64.tar.gz"
+      sha256 "b77e7becd9da51d8653de4adcb9fddd1582bbae62a81def55b959d5f45524886"
 
       define_method(:install) do
         bin.install "close"
@@ -31,16 +31,16 @@ class Close < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/close/releases/download/v0.2.0/close_0.2.0_linux_amd64.tar.gz"
-      sha256 "702e3243884def424d60f8f1a02b8d6180d4d3fd7753d732afe4c84e4acb52f1"
+      url "https://github.com/voska/close/releases/download/v0.2.1/close_0.2.1_linux_amd64.tar.gz"
+      sha256 "5005238ec73b3216bc83e226437fd68dca4deab51028232bc5e5f947068c2b83"
       define_method(:install) do
         bin.install "close"
         generate_completions_from_executable(bin/"close", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/close/releases/download/v0.2.0/close_0.2.0_linux_arm64.tar.gz"
-      sha256 "b52c250168a17f61ca370b7c5a809f9626004e6a98f1a1975ec92e5131360639"
+      url "https://github.com/voska/close/releases/download/v0.2.1/close_0.2.1_linux_arm64.tar.gz"
+      sha256 "89a459d7877934679724220f81941ba4e4262a1ce239f277b374e22d6e7dd6d7"
       define_method(:install) do
         bin.install "close"
         generate_completions_from_executable(bin/"close", "completion")
