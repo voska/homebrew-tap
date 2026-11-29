@@ -5,13 +5,13 @@
 class Loby < Formula
   desc "Canonical CLI for Lob — direct mail, address verification, and campaigns for humans and AI agents."
   homepage "https://lobycli.com"
-  version "0.3.2"
+  version "0.3.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/voska/loby/releases/download/v0.3.2/loby_0.3.2_Darwin_x86_64.tar.gz"
-      sha256 "a175065856091d395b613310208bcc18d63dd2b54c6bb4c194aedb78d9a21b3c"
+      url "https://github.com/voska/loby/releases/download/v0.3.3/loby_0.3.3_Darwin_x86_64.tar.gz"
+      sha256 "735027154a80770814bc2a5aaa92ddfb7068cb0bb1cdf6237bbf1e80607c4456"
 
       define_method(:install) do
         bin.install "loby"
@@ -19,8 +19,8 @@ class Loby < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/voska/loby/releases/download/v0.3.2/loby_0.3.2_Darwin_arm64.tar.gz"
-      sha256 "2d4b6c7049fe64d791311433991abb162cdd835dbc386c3c3cb55ec716defd3f"
+      url "https://github.com/voska/loby/releases/download/v0.3.3/loby_0.3.3_Darwin_arm64.tar.gz"
+      sha256 "6aa8d29ebe7fb4c8c1823ece5ae99b70eace5937f9df974753d0a17da232d5f9"
 
       define_method(:install) do
         bin.install "loby"
@@ -31,16 +31,16 @@ class Loby < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/loby/releases/download/v0.3.2/loby_0.3.2_Linux_x86_64.tar.gz"
-      sha256 "844deb2ac4b1200dd7615a55b76684adab68a378d55e2b4e189ee7150430e475"
+      url "https://github.com/voska/loby/releases/download/v0.3.3/loby_0.3.3_Linux_x86_64.tar.gz"
+      sha256 "d104c04f7affb4b69c0bae4891cf2c1a0b1287b389d1ce365d8117d1e938b854"
       define_method(:install) do
         bin.install "loby"
         generate_completions_from_executable(bin/"loby", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/loby/releases/download/v0.3.2/loby_0.3.2_Linux_arm64.tar.gz"
-      sha256 "9c3f0ee658dc333d62e267ce8a85bc1205308ce14b43f99e0661364d742c573c"
+      url "https://github.com/voska/loby/releases/download/v0.3.3/loby_0.3.3_Linux_arm64.tar.gz"
+      sha256 "813e6c6652e5a93f894bf0fb65e1b19cc71ecd37a0ab2f2b201eb5da6fd3ae46"
       define_method(:install) do
         bin.install "loby"
         generate_completions_from_executable(bin/"loby", "completion")
