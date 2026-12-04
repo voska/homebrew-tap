@@ -5,13 +5,13 @@
 class Websearch < Formula
   desc "Search the web through the Voska LiteLLM proxy"
   homepage "https://github.com/voska/websearch"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/voska/websearch/releases/download/v0.1.1/websearch_0.1.1_darwin_amd64.tar.gz"
-      sha256 "9384f4497a024eaac82721e1869b6722f293c591fc864fa5d0f0746c8eddeeb8"
+      url "https://github.com/voska/websearch/releases/download/v0.1.2/websearch_0.1.2_darwin_amd64.tar.gz"
+      sha256 "76bcd5c4e549f3fce718499d3a59ab1bba528abd10c7f2b046565ba3e8237ece"
 
       define_method(:install) do
         bin.install "websearch"
@@ -19,8 +19,8 @@ class Websearch < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/voska/websearch/releases/download/v0.1.1/websearch_0.1.1_darwin_arm64.tar.gz"
-      sha256 "7bbbe4315c605bb830e1dca84fa873413824c62e7ca8d38efe9ce0320f8ac943"
+      url "https://github.com/voska/websearch/releases/download/v0.1.2/websearch_0.1.2_darwin_arm64.tar.gz"
+      sha256 "d56605173f8677199f007f57be19465ab13acd8d09e99c9a6d95b0b8a3d64e03"
 
       define_method(:install) do
         bin.install "websearch"
@@ -31,16 +31,16 @@ class Websearch < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/websearch/releases/download/v0.1.1/websearch_0.1.1_linux_amd64.tar.gz"
-      sha256 "e41a9f107fbd00e6bc239d81b40977099be75db35e30ccec7fd421cc70c70674"
+      url "https://github.com/voska/websearch/releases/download/v0.1.2/websearch_0.1.2_linux_amd64.tar.gz"
+      sha256 "09e692c6d12076c68ab3d569fafa9e5c4c18dff8d4d7b85a82b6b7f817d3a7e8"
       define_method(:install) do
         bin.install "websearch"
         pkgshare.install "skills"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/websearch/releases/download/v0.1.1/websearch_0.1.1_linux_arm64.tar.gz"
-      sha256 "abe21596930f313c812c3e85b1937943c57d474815dd549757122312285e7892"
+      url "https://github.com/voska/websearch/releases/download/v0.1.2/websearch_0.1.2_linux_arm64.tar.gz"
+      sha256 "122d094bcf4aa04561379b2f6b825732346c7bbcc1afaf3f4f82cc92f999e59f"
       define_method(:install) do
         bin.install "websearch"
         pkgshare.install "skills"
