@@ -5,21 +5,21 @@
 class Toktap < Formula
   desc "Transparent proxy that taps LLM API traffic to extract token usage metrics"
   homepage "https://github.com/voska/toktap"
-  version "0.5.3"
+  version "0.5.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/voska/toktap/releases/download/v0.5.3/toktap_0.5.3_darwin_amd64.tar.gz"
-      sha256 "b291adbf00da708c01fc901b1a1aa4a792d4d7a394fb535c2842c71abc022cbf"
+      url "https://github.com/voska/toktap/releases/download/v0.5.4/toktap_0.5.4_darwin_amd64.tar.gz"
+      sha256 "2bfeec36aee2c30da97bb2fbc7af198c52a15b541ed2acdc64d070b53bd45dc3"
 
       define_method(:install) do
         bin.install "toktap"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/voska/toktap/releases/download/v0.5.3/toktap_0.5.3_darwin_arm64.tar.gz"
-      sha256 "74c23c7fa8e17f78bcc51e84e360dad16031124417f25f62b349ee7cfa1e9a01"
+      url "https://github.com/voska/toktap/releases/download/v0.5.4/toktap_0.5.4_darwin_arm64.tar.gz"
+      sha256 "e08fe4153318a2cea69aca08ab7a43a04b332ca18ff55f60fceaaed18b1d6c0d"
 
       define_method(:install) do
         bin.install "toktap"
@@ -29,15 +29,15 @@ class Toktap < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/toktap/releases/download/v0.5.3/toktap_0.5.3_linux_amd64.tar.gz"
-      sha256 "f4add2db80c7cc57fe62fbdea93451635f670228d27430ecbe1596a252aa29ba"
+      url "https://github.com/voska/toktap/releases/download/v0.5.4/toktap_0.5.4_linux_amd64.tar.gz"
+      sha256 "2c8f19743b277cb13619827c0c510d5c629ca772a408bd5ecd371f783b8f530f"
       define_method(:install) do
         bin.install "toktap"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/toktap/releases/download/v0.5.3/toktap_0.5.3_linux_arm64.tar.gz"
-      sha256 "da4660d35a59e8e55692d4079ca4a77b16ca58a89a3d6513bb7a7f2bda110b02"
+      url "https://github.com/voska/toktap/releases/download/v0.5.4/toktap_0.5.4_linux_arm64.tar.gz"
+      sha256 "a256728bd0bf24a3e87eeb51b5e815dcda1042106a0706352f7e546d6fbf171f"
       define_method(:install) do
         bin.install "toktap"
       end
