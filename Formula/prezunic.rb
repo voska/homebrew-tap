@@ -5,21 +5,21 @@
 class Prezunic < Formula
   desc "Prezunic supermarket CLI for humans and AI agents"
   homepage "https://github.com/voska/prezunic"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/voska/prezunic/releases/download/v0.2.0/prezunic_0.2.0_darwin_amd64.tar.gz"
-      sha256 "07be68e4e5fd9474107be116ba9ef4cf3c38ab165f555c06053fb6ce5840be87"
+      url "https://github.com/voska/prezunic/releases/download/v0.2.1/prezunic_0.2.1_darwin_amd64.tar.gz"
+      sha256 "f31e25c3e57ea49c458f064ec9686ce4e6f8d7ca9f865dbaa080c4a754f99bb7"
 
       define_method(:install) do
         bin.install "prezunic"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/voska/prezunic/releases/download/v0.2.0/prezunic_0.2.0_darwin_arm64.tar.gz"
-      sha256 "fc5c6d32dc084b739d6bf20b6d53f24cd97207b5f6fc93e83270ba8b1694753c"
+      url "https://github.com/voska/prezunic/releases/download/v0.2.1/prezunic_0.2.1_darwin_arm64.tar.gz"
+      sha256 "53ba3b1f6e31130f732e6f605761493e6f185ae913b088d7098e66cb9c3c617f"
 
       define_method(:install) do
         bin.install "prezunic"
@@ -29,15 +29,15 @@ class Prezunic < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/prezunic/releases/download/v0.2.0/prezunic_0.2.0_linux_amd64.tar.gz"
-      sha256 "5864fa5b2983df320f8b846c8002db865e0eae4589330f9ab4f6dba05e3da4e4"
+      url "https://github.com/voska/prezunic/releases/download/v0.2.1/prezunic_0.2.1_linux_amd64.tar.gz"
+      sha256 "ab6e92c8e1b82cef51b9d7c657192a9540a98ea14fd759d54e5445b466cdec8f"
       define_method(:install) do
         bin.install "prezunic"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/prezunic/releases/download/v0.2.0/prezunic_0.2.0_linux_arm64.tar.gz"
-      sha256 "ca4916393c688546f4da2aea2311fd485a6c2aae20bf610cf2d2cbda3576673b"
+      url "https://github.com/voska/prezunic/releases/download/v0.2.1/prezunic_0.2.1_linux_arm64.tar.gz"
+      sha256 "068d78a2f604a1944c8202da2d06ac77d8233d5e45c82cbdc8b6e0ef0dee2dc9"
       define_method(:install) do
         bin.install "prezunic"
       end
