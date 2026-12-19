@@ -5,21 +5,21 @@
 class Venancio < Formula
   desc "Drogaria Venancio pharmacy CLI for humans and AI agents"
   homepage "https://github.com/voska/venancio"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/voska/venancio/releases/download/v0.2.0/venancio_0.2.0_darwin_amd64.tar.gz"
-      sha256 "ff3e0b76cf0e1fc1f845bcddfb4ff2e3eb39e3c62fd04fe74110643b5d22c632"
+      url "https://github.com/voska/venancio/releases/download/v0.2.1/venancio_0.2.1_darwin_amd64.tar.gz"
+      sha256 "f394f70ef123347dabb5100529978528de5bdff72b63474b7370d8f9aaf36e81"
 
       define_method(:install) do
         bin.install "venancio"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/voska/venancio/releases/download/v0.2.0/venancio_0.2.0_darwin_arm64.tar.gz"
-      sha256 "1537aa2c3e8b28b1a49a00a4d204018a49475aa0710e5e9e6dedc0cbd2152b76"
+      url "https://github.com/voska/venancio/releases/download/v0.2.1/venancio_0.2.1_darwin_arm64.tar.gz"
+      sha256 "e004ae9d9071517f2304ced0d2f93699db73316e0f151a2b96bc47f4907559ae"
 
       define_method(:install) do
         bin.install "venancio"
@@ -29,15 +29,15 @@ class Venancio < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/venancio/releases/download/v0.2.0/venancio_0.2.0_linux_amd64.tar.gz"
-      sha256 "f8fc83e249fa8f30454e8cc886c4af4981c0be5832da0e0c11279617960783a3"
+      url "https://github.com/voska/venancio/releases/download/v0.2.1/venancio_0.2.1_linux_amd64.tar.gz"
+      sha256 "8a69af202359da298675960cb4363b56859701134b3896121475faf7ca0e2e99"
       define_method(:install) do
         bin.install "venancio"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/venancio/releases/download/v0.2.0/venancio_0.2.0_linux_arm64.tar.gz"
-      sha256 "34dbcc2bba82eb0f5fdd489f3070d00d0681d81437df036198b19a6c3450e06f"
+      url "https://github.com/voska/venancio/releases/download/v0.2.1/venancio_0.2.1_linux_arm64.tar.gz"
+      sha256 "2524c2d1d1cd745a7a6568d05b3a72e5db4dceec0e1ea20c7324fcda25939418"
       define_method(:install) do
         bin.install "venancio"
       end
