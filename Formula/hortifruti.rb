@@ -5,21 +5,21 @@
 class Hortifruti < Formula
   desc "Hortifruti greengrocer CLI for humans and AI agents"
   homepage "https://github.com/voska/hortifruti"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/voska/hortifruti/releases/download/v0.2.0/hortifruti_0.2.0_darwin_amd64.tar.gz"
-      sha256 "b29b3d8c2468d3f31391ed5c03d822ebede34ed78046f48a7a3406f19d6c92d7"
+      url "https://github.com/voska/hortifruti/releases/download/v0.2.1/hortifruti_0.2.1_darwin_amd64.tar.gz"
+      sha256 "66b672d89a1a66b495b9c62ac054e9a93bd2b504d3552abc49565cc3764ac751"
 
       define_method(:install) do
         bin.install "hortifruti"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/voska/hortifruti/releases/download/v0.2.0/hortifruti_0.2.0_darwin_arm64.tar.gz"
-      sha256 "29fa88cc648acc7663b22f30fed876e2582850118946239f04fbf3b3c8c9ae08"
+      url "https://github.com/voska/hortifruti/releases/download/v0.2.1/hortifruti_0.2.1_darwin_arm64.tar.gz"
+      sha256 "8b34b9878cd479d0638b4867ffae5d1fe2ab1e99b4476c5d9ead42eaff17741b"
 
       define_method(:install) do
         bin.install "hortifruti"
@@ -29,15 +29,15 @@ class Hortifruti < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/hortifruti/releases/download/v0.2.0/hortifruti_0.2.0_linux_amd64.tar.gz"
-      sha256 "ed5b71181ae3340aa07ec2e37778080ad1ad5e0df8a7b7ec88cdc0a1fed4d778"
+      url "https://github.com/voska/hortifruti/releases/download/v0.2.1/hortifruti_0.2.1_linux_amd64.tar.gz"
+      sha256 "4bb8a9208f549df5b88476bd4db355f9eeeab2bd4b4a7eef61ba8021fa3ae583"
       define_method(:install) do
         bin.install "hortifruti"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/hortifruti/releases/download/v0.2.0/hortifruti_0.2.0_linux_arm64.tar.gz"
-      sha256 "aeb5959715fce7cc243727402b95724e54d94f18566bf639934749e34696014b"
+      url "https://github.com/voska/hortifruti/releases/download/v0.2.1/hortifruti_0.2.1_linux_arm64.tar.gz"
+      sha256 "95ddaee26135c7595d6933268f5193be76fb30ac92ccb93fc325478b3ecea87b"
       define_method(:install) do
         bin.install "hortifruti"
       end
