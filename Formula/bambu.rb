@@ -5,21 +5,21 @@
 class Bambu < Formula
   desc "Slice, check, send and monitor Bambu Lab prints over LAN, for humans and AI agents"
   homepage "https://github.com/voska/bambu"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/voska/bambu/releases/download/v0.3.0/bambu_0.3.0_darwin_amd64.tar.gz"
-      sha256 "afb9e4159b078d09ac81871b237d4d845aeea474a96ca11a3faa50b93ecd3789"
+      url "https://github.com/voska/bambu/releases/download/v0.4.0/bambu_0.4.0_darwin_amd64.tar.gz"
+      sha256 "df2579ad8c59b37ddf3dc54b43ca3a4f5b8cacc681e52936d3510196773875fc"
 
       define_method(:install) do
         bin.install "bambu"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/voska/bambu/releases/download/v0.3.0/bambu_0.3.0_darwin_arm64.tar.gz"
-      sha256 "845aa9fe314a900eb8944b60332c1d00157d5f8456f48688427c1ed75585a4c7"
+      url "https://github.com/voska/bambu/releases/download/v0.4.0/bambu_0.4.0_darwin_arm64.tar.gz"
+      sha256 "0ba8722b982cd0cd79b4e8cf54a20d187032802b922a3d45620ac1453449b4c0"
 
       define_method(:install) do
         bin.install "bambu"
@@ -29,15 +29,15 @@ class Bambu < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/bambu/releases/download/v0.3.0/bambu_0.3.0_linux_amd64.tar.gz"
-      sha256 "d99b998d580b1b094d39092d7142fdf26daa7b996ea5c216aaa451e74e8181da"
+      url "https://github.com/voska/bambu/releases/download/v0.4.0/bambu_0.4.0_linux_amd64.tar.gz"
+      sha256 "e38ed056e290c80d13ae635ee655d07954fb00cbb0c74977635164e6ca5577f6"
       define_method(:install) do
         bin.install "bambu"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/bambu/releases/download/v0.3.0/bambu_0.3.0_linux_arm64.tar.gz"
-      sha256 "16bef88217fd3c877c2a0963ef4b888fa1fb1ab94d11db1c7d02edf9d0ba303a"
+      url "https://github.com/voska/bambu/releases/download/v0.4.0/bambu_0.4.0_linux_arm64.tar.gz"
+      sha256 "c1fe85a92efac40cf1547d7d63254d35bcd4bb186dd307d448c418d5bf46d69c"
       define_method(:install) do
         bin.install "bambu"
       end
