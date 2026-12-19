@@ -5,21 +5,21 @@
 class Frescatto < Formula
   desc "Frescatto fish & seafood CLI for humans and AI agents"
   homepage "https://github.com/voska/frescatto"
-  version "0.6.0"
+  version "0.6.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/voska/frescatto/releases/download/v0.6.0/frescatto_0.6.0_darwin_amd64.tar.gz"
-      sha256 "49ae511be451f181db9fda3b79bfa0f801a246ff5c7efae617999fe6f2c96bb4"
+      url "https://github.com/voska/frescatto/releases/download/v0.6.1/frescatto_0.6.1_darwin_amd64.tar.gz"
+      sha256 "56b5396bce4b9ba79d06054b8bb2d9b1c756ff265d26b3e706fc938967bb3408"
 
       define_method(:install) do
         bin.install "frescatto"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/voska/frescatto/releases/download/v0.6.0/frescatto_0.6.0_darwin_arm64.tar.gz"
-      sha256 "364c47b7c8803d54635f9bf7c77ae6a70e79d28e1ffa0bfbc89cfe1df9af4249"
+      url "https://github.com/voska/frescatto/releases/download/v0.6.1/frescatto_0.6.1_darwin_arm64.tar.gz"
+      sha256 "d488ccc075e7173b1c86485f6130bf39e29b4777981c3ade00dc5c84ea9ca6e8"
 
       define_method(:install) do
         bin.install "frescatto"
@@ -29,15 +29,15 @@ class Frescatto < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/frescatto/releases/download/v0.6.0/frescatto_0.6.0_linux_amd64.tar.gz"
-      sha256 "0e3f21c34cd3404373bb96fc49e249b14a448d22895d5fc5d81bac65216e5681"
+      url "https://github.com/voska/frescatto/releases/download/v0.6.1/frescatto_0.6.1_linux_amd64.tar.gz"
+      sha256 "502d12cb4c3a6ae6738ec2d7e11e3a24c9d39ff0a2cba3e7299be8de0141c034"
       define_method(:install) do
         bin.install "frescatto"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/frescatto/releases/download/v0.6.0/frescatto_0.6.0_linux_arm64.tar.gz"
-      sha256 "42717783befce174644017d886921f65d54613027fbf0eff83b1a6a9fadfb6f4"
+      url "https://github.com/voska/frescatto/releases/download/v0.6.1/frescatto_0.6.1_linux_arm64.tar.gz"
+      sha256 "52787bd37c08e7ea15eaf4e39daf413544774e75cd8dae551a1997b609ca382c"
       define_method(:install) do
         bin.install "frescatto"
       end
