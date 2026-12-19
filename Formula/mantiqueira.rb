@@ -5,21 +5,21 @@
 class Mantiqueira < Formula
   desc "Mantiqueira em Casa egg CLI for humans and AI agents"
   homepage "https://github.com/voska/mantiqueira"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/voska/mantiqueira/releases/download/v0.2.0/mantiqueira_0.2.0_darwin_amd64.tar.gz"
-      sha256 "f26fa1a32e07a8c4d69a60f0893bdfb0386438b25da859753101839b0da0ec81"
+      url "https://github.com/voska/mantiqueira/releases/download/v0.2.1/mantiqueira_0.2.1_darwin_amd64.tar.gz"
+      sha256 "f227b2adff064072bc3d42da983dd7c730b72d8821d0a44c082949f009662c49"
 
       define_method(:install) do
         bin.install "mantiqueira"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/voska/mantiqueira/releases/download/v0.2.0/mantiqueira_0.2.0_darwin_arm64.tar.gz"
-      sha256 "e026b48d72998b8edc5512eeb67132fc825cd91fe77d5b42b186fd4d4c94edc2"
+      url "https://github.com/voska/mantiqueira/releases/download/v0.2.1/mantiqueira_0.2.1_darwin_arm64.tar.gz"
+      sha256 "6af3f7f8a733a501a360842925cf503aa74a7fabeaca42870e700cf7a4d1b13d"
 
       define_method(:install) do
         bin.install "mantiqueira"
@@ -29,15 +29,15 @@ class Mantiqueira < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/mantiqueira/releases/download/v0.2.0/mantiqueira_0.2.0_linux_amd64.tar.gz"
-      sha256 "4073ab27451b560f7c519efd76e87e0215bb8690f56d587c72d395d62777bb58"
+      url "https://github.com/voska/mantiqueira/releases/download/v0.2.1/mantiqueira_0.2.1_linux_amd64.tar.gz"
+      sha256 "75e8061da9c40b1de1c0e7f226cbebedf6d280cd405f44fd00e4a3339807c871"
       define_method(:install) do
         bin.install "mantiqueira"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/mantiqueira/releases/download/v0.2.0/mantiqueira_0.2.0_linux_arm64.tar.gz"
-      sha256 "9e37706874b4cb67eb4a08d348fb7c127bec73da1f754c31d02c4188b2ebe119"
+      url "https://github.com/voska/mantiqueira/releases/download/v0.2.1/mantiqueira_0.2.1_linux_arm64.tar.gz"
+      sha256 "d1110c710907d80f93c01c8df72bf5dc0c69173cee7d59f28d4c79883c166b19"
       define_method(:install) do
         bin.install "mantiqueira"
       end
