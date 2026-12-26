@@ -5,21 +5,21 @@
 class Wingmint < Formula
   desc "Wingmint flying club CLI for humans and AI agents"
   homepage "https://github.com/voska/wingmint"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/voska/wingmint/releases/download/v0.1.1/wingmint_0.1.1_darwin_amd64.tar.gz"
-      sha256 "bb94d2a103b638d09074f374cb5d436dff8e5a1b53a495adc5e1fa74d6388423"
+      url "https://github.com/voska/wingmint/releases/download/v0.1.2/wingmint_0.1.2_darwin_amd64.tar.gz"
+      sha256 "805600a9440434fac79e7753801a6ffed326372dcc8f46673f16a10ffc7375d4"
 
       define_method(:install) do
         bin.install "wingmint"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/voska/wingmint/releases/download/v0.1.1/wingmint_0.1.1_darwin_arm64.tar.gz"
-      sha256 "8cddcf522e43c224d28b0f751cb6fc88c4927f0a18312225bdbc9765f08b5b5a"
+      url "https://github.com/voska/wingmint/releases/download/v0.1.2/wingmint_0.1.2_darwin_arm64.tar.gz"
+      sha256 "253f3fc1438bed0becec252e883ddbeacde329e80a03a8496753fe3be41a1100"
 
       define_method(:install) do
         bin.install "wingmint"
@@ -29,15 +29,15 @@ class Wingmint < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/wingmint/releases/download/v0.1.1/wingmint_0.1.1_linux_amd64.tar.gz"
-      sha256 "9f89770a2ef8aaf479dd4542df7ac2722ba6571b027a44134c66f706135b6795"
+      url "https://github.com/voska/wingmint/releases/download/v0.1.2/wingmint_0.1.2_linux_amd64.tar.gz"
+      sha256 "e676f45f132373c29a27a309642a0704e0345e460443f7818c9ea82eebc63b6c"
       define_method(:install) do
         bin.install "wingmint"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/wingmint/releases/download/v0.1.1/wingmint_0.1.1_linux_arm64.tar.gz"
-      sha256 "d28838936a2ef879881a9049e1bd745991d241898286cbb6eb58e50775590871"
+      url "https://github.com/voska/wingmint/releases/download/v0.1.2/wingmint_0.1.2_linux_arm64.tar.gz"
+      sha256 "63be18efb32b085f8127f0555a378a32f592f329a9429ddd6aecc9e84212d2ab"
       define_method(:install) do
         bin.install "wingmint"
       end
