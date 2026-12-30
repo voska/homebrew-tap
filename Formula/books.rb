@@ -5,21 +5,21 @@
 class Books < Formula
   desc "Headless, self-hosted double-entry accounting CLI & API for humans and AI agents"
   homepage "https://github.com/voska/openbooks"
-  version "0.1.1"
+  version "0.1.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/voska/openbooks/releases/download/v0.1.1/books_0.1.1_darwin_amd64.tar.gz"
-      sha256 "47f1eb76505275eb1078ede06ea1c6804ed4d30fb0c5ca4df4b7846f71dd0382"
+      url "https://github.com/voska/openbooks/releases/download/v0.1.2/books_0.1.2_darwin_amd64.tar.gz"
+      sha256 "85168f9dfa2d1f6f3668ba892ba0e4e34643f6c1ee0009a2b9020b17a6fc3ff2"
 
       define_method(:install) do
         bin.install "books"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/voska/openbooks/releases/download/v0.1.1/books_0.1.1_darwin_arm64.tar.gz"
-      sha256 "d05909bd788ee068325c5b9d4a5f158db5b5ea6352bae3625c6bb8880bc05dc2"
+      url "https://github.com/voska/openbooks/releases/download/v0.1.2/books_0.1.2_darwin_arm64.tar.gz"
+      sha256 "3418a120759961776d51cb09e52799f608bdd12303a0a9a6bbefdb4b645beeee"
 
       define_method(:install) do
         bin.install "books"
@@ -29,15 +29,15 @@ class Books < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/openbooks/releases/download/v0.1.1/books_0.1.1_linux_amd64.tar.gz"
-      sha256 "e19b73dff0e38c03a12496640974978d6e56a1869248ed2b4aa2dafe1db5f6e0"
+      url "https://github.com/voska/openbooks/releases/download/v0.1.2/books_0.1.2_linux_amd64.tar.gz"
+      sha256 "34f202666f198d88b2180f8296088cab4b0ab5226da90b22693ab9dad19eea7b"
       define_method(:install) do
         bin.install "books"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/openbooks/releases/download/v0.1.1/books_0.1.1_linux_arm64.tar.gz"
-      sha256 "16ea200580726f72f5e2c966bddb59a61273f88cc647dc2093d3b0c1c0ef2ac9"
+      url "https://github.com/voska/openbooks/releases/download/v0.1.2/books_0.1.2_linux_arm64.tar.gz"
+      sha256 "cc39dc05dbdcbd606c0642e48b5bd0ee346aea1b93b4d46a9117e2caddb58cbf"
       define_method(:install) do
         bin.install "books"
       end
