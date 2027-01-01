@@ -5,21 +5,21 @@
 class Books < Formula
   desc "Self-hosted double-entry accounting in a single binary, for people and AI agents"
   homepage "https://books.cash"
-  version "0.2.1"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/voska/openbooks/releases/download/v0.2.1/books_0.2.1_darwin_amd64.tar.gz"
-      sha256 "cffade8b24213f304fcce6136bcb77f1452ccf011d0ce171c0822449bb22ce39"
+      url "https://github.com/voska/openbooks/releases/download/v0.3.0/books_0.3.0_darwin_amd64.tar.gz"
+      sha256 "6fde2801cdd4327bd9f9448f6a35f0b7e529addc7e191ca5b7d8a42dee389555"
 
       define_method(:install) do
         bin.install "books"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/voska/openbooks/releases/download/v0.2.1/books_0.2.1_darwin_arm64.tar.gz"
-      sha256 "805474d1d648267c06ad5cb020aa27e568d4755ad3eee4dd3751332d4974b4b2"
+      url "https://github.com/voska/openbooks/releases/download/v0.3.0/books_0.3.0_darwin_arm64.tar.gz"
+      sha256 "8095a0175eebb8c6ba62fa2b6d363b2713d6ad8fefd44f91b54aa70e2973469b"
 
       define_method(:install) do
         bin.install "books"
@@ -29,15 +29,15 @@ class Books < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/openbooks/releases/download/v0.2.1/books_0.2.1_linux_amd64.tar.gz"
-      sha256 "52c221602f0fc0f106b1f529ad54b0815a63e381ec59581859a81dd824a5de67"
+      url "https://github.com/voska/openbooks/releases/download/v0.3.0/books_0.3.0_linux_amd64.tar.gz"
+      sha256 "f16bc802efa33c51fd7df64e12275af53d0e3f3e2b5c90eb608f744fdb80f25f"
       define_method(:install) do
         bin.install "books"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/voska/openbooks/releases/download/v0.2.1/books_0.2.1_linux_arm64.tar.gz"
-      sha256 "d5bfae6a20826bc39ca23ed793a35687fe8c54b567389bf0e08752432e2aed9d"
+      url "https://github.com/voska/openbooks/releases/download/v0.3.0/books_0.3.0_linux_arm64.tar.gz"
+      sha256 "7c11216f0c3d0b2846f56d94b0b01e3c85f683f0f08134ef32bc5ae3fff62e96"
       define_method(:install) do
         bin.install "books"
       end
